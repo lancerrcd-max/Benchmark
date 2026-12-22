@@ -1,0 +1,25 @@
+# Frontend (Node / Vite / React / Next)
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# Backend (Python / Flask / SQLite)
+__pycache__/
+*.pyc
+venv/
+.venv/
+instance/
+*.db
+*.sqlite3
+
+# Secrets & Environment Variables
+.env
+.env.*
+*.pem
+*.key
+
+# Stray / OS files
+.DS_Store
+{routes,models,utils}
